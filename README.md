@@ -1,27 +1,56 @@
-[![akinolaemmanuel49's Holopin board](https://holopin.io/api/user/board?user=krazykahunaguy)](https://holopin.io/@krazykahunaguy)
 
-![@akinolaemmanuel49's profile view](https://komarev.com/ghpvc/?username=akinolaemmanuel49&style=for-the-badge)
+<!--![@akinolaemmanuel49's profile view](https://komarev.com/ghpvc/?username=akinolaemmanuel49&style=for-the-badge)-->
 
-# 👋 Hey there! I'm Akinola Abiodun Emmanuel
+# Hi, I'm Abiodun 👋
 
-I'm a Computer Engineering graduate and a backend-focused developer passionate about building scalable systems with **Golang**, **Python**, and **TypeScript**. I enjoy applying industry best practices like **domain-driven design**, **microservices**, and **event-driven architectures** to real-world projects.
-
----
-
-## 💡 What I enjoy
-- Exploring **AI/ML**, **IoT**, and **fintech**
-- Writing clean, testable code and optimizing developer experience
-- Learning about system design and secure backend architectures
+**Backend engineer** building secure, scalable systems in **Go** and **Python**, with TypeScript/React when a product needs it. **Open to work** (backend / platform roles, remote).
 
 ---
 
-## 🤝 Let's connect!
-I'm open to **collaborations**, **internships**, and **job opportunities** in backend development.  
-📩 Reach me at [akinolaemmanuel49@gmail.com](mailto:akinolaemmanuel49@gmail.com)  
-Let’s build something amazing together!
+## Impact
+- Cut back-office query latency by 95% (4 minutes to 10 seconds) by designing a periodic precomputation strategy with MongoDB aggregation pipelines.
+- Built the async media pipeline (upload, transcoding, playback) behind a video Stories feature used by thousands of people daily.
+- Designed database schemas and REST APIs across 4 products in Go (Fiber), TypeScript, React and MongoDB.
 
 ---
 
+## Featured projects
+<table width="100%">
+  <tr>
+    <td><b>Project</b></td>
+    <td><b>What it demonstrates</b></td>
+    <td><b>Stack</b></td>
+  </tr>
+  <tr>
+    <td>LockKeep</td>
+    <td>Zero-knowledge secrets manager. Secrets are encrypted client-side with AES-GCM, so the server never sees plaintext. Pluggable KDFs (scrypt / Argon2id) with automatic migration.</td>
+    <td>Go, React, MongoDB, Auth0</td>
+  </tr>
+  
+  <tr>
+    <td>Ọjà</td>
+    <td>Multi-tenant e-commerce platform. Tenant-scoped hand-written SQL, RBAC, and a drag-and-drop storefront designer with subdomain/path tenant resolution.</td>
+    <td>FastAPI, PostgreSQL, React, TypeScript</td>
+  </tr>
+  
+  <tr>
+    <td>URL Shortener</td>
+    <td>Collision-resistant base62 short links, Redis caching, click analytics dashboard.</td>
+    <td>FastAPI, Next.js, PostgreSQL, Redis</td>
+  </tr>
+</table>
+
+## Stack
+**Languages**: Go, Python, TypeScript, JavaScript 
+**Backend**: Fiber, Gin, FastAPI, Flask, Django 
+**Data**: PostgreSQL, MongoDB, Redis, MySQL, SQLite 
+**Infra**: Docker, Docker Compose, Traefik, GitHub Actions, RabbitMQ 
+**Frontend**: React, Next.js
+
+## Get in touch
+[📩 akinolaemmanuel49@gmail.com](mailto:akinolaemmanuel49@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/akinola-emmanuel) · [🌐 Portfolio](https://akinola-abiodun.vercel.app)
+
+<!--
 ## 📊 My GitHub and WakaTime Stats
 
 <div align="center">
@@ -40,10 +69,4 @@ Let’s build something amazing together!
     </tr>
   </table>
 </div>
-
-
-<!-- <div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=akinolaemmanuel49&border_radius=10" />
-  </a>
-</div> -->
+-->
