@@ -1,72 +1,57 @@
-
-<!--![@akinolaemmanuel49's profile view](https://komarev.com/ghpvc/?username=akinolaemmanuel49&style=for-the-badge)-->
-
 # Hi, I'm Abiodun 👋
 
-**Backend engineer** building secure, scalable systems in **Go** and **Python**, with TypeScript/React when a product needs it. **Open to work** (backend / platform roles, remote).
+**Backend-first software engineer** building secure, scalable systems in **Go** and **Python** — and shipping **TypeScript / React** frontends, CLIs, and browser extensions when a product calls for end-to-end ownership.
+
+I care about clear system boundaries, cryptographic and tenant isolation, pragmatic SQL, and software that stays fast and maintainable under real production load.
 
 ---
 
-## Impact
-- Cut back-office query latency by 95% (4 minutes to 10 seconds) by designing a periodic precomputation strategy with MongoDB aggregation pipelines.
-- Built the async media pipeline (upload, transcoding, playback) behind a video Stories feature used by thousands of people daily.
-- Designed database schemas and REST APIs across 4 products in Go (Fiber), TypeScript, React and MongoDB.
+## Selected Impact
+
+- **Fintech & Payments Infrastructure (Omits Financial & Technology Inc.)**: Built and maintained backend workflows for cross-border FX pricing, automated treasury threshold alerting, KYC/AML compliance tracking.
+- **95% Query Latency Reduction (Unboxd / Weddn)**: Cut back-office query times from ~4 minutes to ~10 seconds by introducing periodic precomputation with MongoDB aggregation pipelines.
+- **Async Video Pipeline**: Engineered the upload, transcoding, and playback pipeline (Cloudflare Streams) powering a Stories feature used by thousands of daily users.
+- **Multi-Product Backend & Storefront Systems (Unboxd & Zirro)**: Designed schemas, REST APIs, cross-service integrations, and configurable storefront architecture across four production products in Go (Fiber), TypeScript, React, and MongoDB.
 
 ---
 
-## Featured projects
-<table width="100%">
-  <tr>
-    <td><b>Project</b></td>
-    <td><b>What it demonstrates</b></td>
-    <td><b>Stack</b></td>
-  </tr>
-  <tr>
-    <td>LockKeep</td>
-    <td>Zero-knowledge secrets manager. Secrets are encrypted client-side with AES-GCM, so the server never sees plaintext. Pluggable KDFs (scrypt / Argon2id) with automatic migration.</td>
-    <td>Go, React, MongoDB, Auth0</td>
-  </tr>
-  
-  <tr>
-    <td>Ọjà</td>
-    <td>Multi-tenant e-commerce platform. Tenant-scoped hand-written SQL, RBAC, and a drag-and-drop storefront designer with subdomain/path tenant resolution.</td>
-    <td>FastAPI, PostgreSQL, React, TypeScript</td>
-  </tr>
-  
-  <tr>
-    <td>URL Shortener</td>
-    <td>Collision-resistant base62 short links, Redis caching, click analytics dashboard.</td>
-    <td>FastAPI, Next.js, PostgreSQL, Redis</td>
-  </tr>
-</table>
+## Featured Projects
 
-## Stack
-**Languages**: Go, Python, TypeScript, JavaScript 
-**Backend**: Fiber, Gin, FastAPI, Flask, Django 
-**Data**: PostgreSQL, MongoDB, Redis, MySQL, SQLite 
-**Infra**: Docker, Docker Compose, Traefik, GitHub Actions, RabbitMQ 
-**Frontend**: React, Next.js
+| Project | What It Demonstrates | Stack |
+| :--- | :--- | :--- |
+| **[LockKeep](https://github.com/akinolaemmanuel49/lockkeep)**<br>[Personal](https://lockkeep-personal.vercel.app) · [Org](https://lockkeep-org.vercel.app) | Self-hosted secrets manager built as two products sharing one cryptographic core: a **Personal** zero-knowledge vault (web + Manifest V3 browser extension with inline autofill, client-side Argon2id & AES-256-GCM) and **Organizations** (team RBAC, HashiCorp-KV-style versioned secret paths with HKDF-SHA256, `lockkeep-ci` CLI + composite GitHub Action, audit logs). | Go, Gin, MongoDB, React 19, TypeScript, WXT (MV3) |
+| **[Ọjà](https://github.com/akinolaemmanuel49/oja)**<br>[Admin](https://oja-app.onrender.com) · [Storefront](https://oja-storefront.onrender.com) | Multi-tenant e-commerce SaaS monorepo with PostgreSQL Row-Level Security (RLS) and hand-written SQL, **Storefront Studio v2** (drag-and-drop WYSIWYG designer), dual subdomain/path tenant routing, Paystack checkout, and tiered subscription quota enforcement. | Python, FastAPI, PostgreSQL (RLS), React, TypeScript |
+| **[SketchStack](https://github.com/akinolaemmanuel49/sketchstack)** | Multi-language CLI and Web UI for scaffolding modular backend services across **Go**, **Python**, and **TypeScript** with checksum-tracked feature lifecycle management (`add` / `remove`), Docker setup, and one-command GitHub publishing. | Go, React, TypeScript, Docker |
+| **[URL Shortener](https://github.com/akinolaemmanuel49/URL-Shortener-Service)** | Full-stack link management platform with Base62 short codes, async PostgreSQL, Redis read-through caching, Auth0/JWT authentication, and click/geographic analytics. | Python, FastAPI, Next.js, PostgreSQL, Redis, Docker |
 
-## Get in touch
+---
+
+## How I Work
+
+- **Security by default**: Zero-knowledge client-side crypto, Postgres RLS, HTTP-only sessions, RBAC/approval workflows, and structured audit trails.
+- **Pragmatic data access**: Comfortable dropping down to hand-written SQL, `sqlc`/`pgx`, and tuned aggregation pipelines when ORMs get in the way.
+- **Developer experience**: Makefile-driven local workflows, strict linting/type-checking, reproducible environments, and clean API contracts.
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Go, Python, TypeScript, JavaScript, SQL |
+| **Backend** | Gin, Fiber, Chi, FastAPI, Flask, Django, REST, SSE |
+| **Data** | PostgreSQL (RLS, `pgx`, `sqlc`, Alembic, `goose`), MongoDB, Redis, MySQL, SQLite |
+| **Frontend & Client** | React, Next.js, Vite, Tailwind CSS, WXT (MV3 Extensions), Expo / React Native |
+| **Infra & Tooling** | Docker, Docker Compose, Traefik, GitHub Actions, AWS S3, Cloudflare Streams, Paystack, RabbitMQ |
+
+---
+
+## Currently Exploring
+
+Rust systems fundamentals, event-driven workflow automation, and interactive mobile game engines with React Native (Expo + Skia).
+
+---
+
+## Get in Touch
+
 [📩 akinolaemmanuel49@gmail.com](mailto:akinolaemmanuel49@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/akinola-emmanuel) · [🌐 Portfolio](https://akinola-abiodun.vercel.app)
-
-<!--
-## 📊 My GitHub and WakaTime Stats
-
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-          <img width="100%" src="https://github-readme-stats.vercel.app/api?username=akinolaemmanuel49&show_icons=true&theme=default&border_radius=10" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-          <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs?username=akinolaemmanuel49&layout=compact&langs_count=8&card_width=320&border_radius=10" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
--->
